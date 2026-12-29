@@ -1,0 +1,59 @@
+﻿column_name,data_type,non_null_count,missing_count,missing_percentage,coverage_percentage,treatment
+post_training_compute_flop,float64,4,3729,99.89,0.11,Preserve missing; no numerical imputation
+post_training_compute_notes,str,5,3728,99.87,0.13,Preserve missing explanatory notes
+archived_links,str,24,3709,99.36,0.64,Preserve missing; no imputation
+hardware_utilization_hfu,float64,25,3708,99.33,0.67,Preserve missing; no numerical imputation
+training_compute_lower_bound,float64,28,3705,99.25,0.75,Preserve missing; no numerical imputation
+training_compute_upper_bound,float64,42,3691,98.87,1.13,Preserve missing; no numerical imputation
+training_cloud_compute_vendor,str,57,3676,98.47,1.53,Preserve missing; no imputation
+hardware_utilization_mfu,float64,63,3670,98.31,1.69,Preserve missing; no numerical imputation
+training_data_center,str,69,3664,98.15,1.85,Preserve missing; no imputation
+foundation_model,boolean,78,3655,97.91,2.09,Preserve nullable boolean
+utilization_notes,str,88,3645,97.64,2.36,Preserve missing explanatory notes
+frontier_model,boolean,138,3595,96.3,3.7,Preserve nullable boolean
+batch_size_notes,str,197,3536,94.72,5.28,Preserve missing explanatory notes
+training_chip_hours,float64,215,3518,94.24,5.76,Preserve missing; no numerical imputation
+training_compute_cost_2023_usd,float64,225,3508,93.97,6.03,Preserve missing; no numerical imputation
+batch_size,float64,251,3482,93.28,6.72,Preserve missing; no numerical imputation
+finetune_compute_flop,float64,260,3473,93.04,6.96,Preserve missing; no numerical imputation
+finetune_compute_notes,str,303,3430,91.88,8.12,Preserve missing explanatory notes
+approach,str,317,3416,91.51,8.49,Preserve missing; use bridge tables
+numerical_format,category,375,3358,89.95,10.05,Preserve missing and explicit Unknown
+active_parameters,float64,394,3339,89.45,10.55,Preserve missing; no numerical imputation
+wikitext_and_penn_treebank_data,str,404,3329,89.18,10.82,Preserve missing; no imputation
+possibly_over_1e23_flop,boolean,521,3212,86.04,13.96,Preserve nullable boolean
+training_time_hours,float64,558,3175,85.05,14.95,Preserve missing; no numerical imputation
+training_time_notes,str,615,3118,83.53,16.47,Preserve missing explanatory notes
+hugging_face_developer_id,str,698,3035,81.3,18.7,Preserve missing; no imputation
+base_model,str,710,3023,80.98,19.02,Preserve missing; no imputation
+training_power_draw_w,float64,783,2950,79.02,20.98,Preserve missing; no numerical imputation
+epochs,float64,808,2925,78.36,21.64,Preserve missing; no numerical imputation
+hardware_quantity,Int64,860,2873,76.96,23.04,Preserve missing; no numerical imputation
+notability_criteria_notes,str,881,2852,76.4,23.6,Preserve missing explanatory notes
+notability_criteria,str,1145,2588,69.33,30.67,Preserve missing; no imputation
+training_hardware,str,1199,2534,67.88,32.12,Preserve missing; no imputation
+training_compute_flop,float64,1432,2301,61.64,38.36,Preserve missing; no numerical imputation
+training_dataset_size_total,str,1449,2284,61.18,38.82,Preserve missing; no imputation
+training_compute_estimation_method,str,1453,2280,61.08,38.92,Preserve missing; use bridge tables
+citations,Int64,1484,2249,60.25,39.75,Preserve missing; no numerical imputation
+training_compute_notes,str,1680,2053,55.0,45.0,Preserve missing explanatory notes
+dataset_size_notes,str,1722,2011,53.87,46.13,Preserve missing explanatory notes
+accessibility_notes,str,1831,1902,50.95,49.05,Preserve missing explanatory notes
+parameters_notes,str,1966,1767,47.33,52.67,Preserve missing explanatory notes
+parameters,float64,2387,1346,36.06,63.94,Preserve missing; no numerical imputation
+training_code_accessibility,category,2437,1296,34.72,65.28,Preserve missing; no imputation
+authors,str,2712,1021,27.35,72.65,Preserve missing; no imputation
+open_model_weights,boolean,2890,843,22.58,77.42,Preserve nullable boolean
+model_accessibility,category,2894,839,22.48,77.52,Preserve missing; no imputation
+abstract,str,3189,544,14.57,85.43,Preserve missing; no imputation
+confidence,category,3537,196,5.25,94.75,Preserve missing and explicit Unknown
+reference,str,3572,161,4.31,95.69,Preserve missing; no imputation
+task,str,3639,94,2.52,97.48,Preserve missing; use bridge tables
+organization_categorization,str,3640,93,2.49,97.51,Preserve missing; no imputation
+country_of_organization,str,3651,82,2.2,97.8,Preserve missing; use bridge tables
+organization,str,3667,66,1.77,98.23,Preserve missing; use bridge tables
+domain,str,3669,64,1.71,98.29,Preserve missing; use bridge tables
+link,str,3701,32,0.86,99.14,Preserve missing; no imputation
+publication_date,datetime64[us],3729,4,0.11,99.89,Preserve missing date
+model,str,3733,0,0.0,100.0,No missing values
+last_modified,"datetime64[us, UTC]",3733,0,0.0,100.0,No missing values

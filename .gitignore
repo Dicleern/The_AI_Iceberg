@@ -26,3 +26,11 @@ Thumbs.db
 
 # Log files
 *.log
+
+# Record-level data quality reports
+reports/data_quality/epoch/review_records.csv
+reports/data_quality/epoch/numerical_issues.csv
+reports/data_quality/epoch/outlier_details.csv# Record-level data quality reports
+reports/data_quality/epoch/review_records.csv
+reports/data_quality/epoch/numerical_issues.csv
+reports/data_quality/epoch/outlier_details.csv
