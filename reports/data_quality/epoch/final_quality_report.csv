@@ -1,0 +1,15 @@
+﻿validation_check,status
+Record reconciliation,PASS
+Primary key uniqueness,PASS
+Primary key completeness,PASS
+Duplicate-free records,PASS
+Original column preservation,PASS
+Missing treatment coverage,PASS
+Bridge table completeness,PASS
+Bridge relationship uniqueness,PASS
+Bridge value completeness,PASS
+Bridge referential integrity,PASS
+Parameter consistency,PASS
+Hardware utilization validity,PASS
+Numerical issue traceability,PASS
+Outlier report consistency,PASS

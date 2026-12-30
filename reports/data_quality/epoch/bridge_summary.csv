@@ -1,0 +1,7 @@
+﻿table_name,total_relationships,unique_models,unique_categories,duplicate_count,missing_count,coverage_percentage
+domain,5052,3669,22,0,0,98.29
+task,8106,3639,246,0,0,97.48
+approach,321,317,5,0,0,8.49
+training_compute_estimation_method,1709,1453,8,0,0,38.92
+organization,5806,3667,1034,0,0,98.23
+country,4379,3645,49,0,0,97.64
