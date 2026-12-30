@@ -1,0 +1,38 @@
+﻿column_name,missing_count,missing_percentage,classification,treatment
+fam_all_desc,1725027,95.09,Structural missingness,Preserve nulls for models with zero family members
+n_adapter,1725027,95.09,Structural missingness,Preserve nulls for models with zero family members
+n_finetune,1725027,95.09,Structural missingness,Preserve nulls for models with zero family members
+fam_7d_desc,1725027,95.09,Structural missingness,Preserve nulls for models with zero family members
+n_merge,1725027,95.09,Structural missingness,Preserve nulls for models with zero family members
+fam_dl30_desc,1725027,95.09,Structural missingness,Preserve nulls for models with zero family members
+n_quantized,1725027,95.09,Structural missingness,Preserve nulls for models with zero family members
+growth_7d,1716869,94.64,Threshold-based missingness,Preserve nulls when dl_base7d is missing or below 100
+base_ids,1037708,57.2,Model lineage,Preserve nulls without inferring model origin
+base_relation,1037708,57.2,Model lineage,Preserve nulls without inferring model origin
+license,914831,50.43,Model metadata,Preserve unavailable metadata
+params,909002,50.11,Model metadata,Preserve unavailable metadata
+pipeline_tag,747984,41.23,Model metadata,Preserve unavailable metadata
+library_name,507896,28.0,Model metadata,Preserve unavailable metadata
+peak_share,467029,25.75,Activity and temporal coverage related,Preserve nulls and retain observed values
+dl_base7d,86647,4.78,Missing historical baseline,Preserve unavailable historical metrics
+dl_prev7d,49466,2.73,Missing historical downloads,Preserve unavailable historical metrics
+trending,11,0.0,Conflicting source values,Preserve nulls and retain audit records
+id,0,0.0,Complete,No action required
+dl_all,0,0.0,Complete,No action required
+dl30,0,0.0,Complete,No action required
+first_seen,0,0.0,Complete,No action required
+likes,0,0.0,Complete,No action required
+created_at,0,0.0,Complete,No action required
+last_modified,0,0.0,Complete,No action required
+likes_7d,0,0.0,Complete,No action required
+dl_7d,0,0.0,Complete,No action required
+steps,0,0.0,Complete,No action required
+author,0,0.0,Complete,No action required
+rank_7d,0,0.0,Complete,No action required
+fam_members,0,0.0,Complete,No action required
+rank_dl30,0,0.0,Complete,No action required
+rank_task,0,0.0,Complete,No action required
+is_gguf,0,0.0,Complete,No action required
+fam_dl30,0,0.0,Complete,No action required
+fam_all,0,0.0,Complete,No action required
+fam_7d,0,0.0,Complete,No action required

@@ -30,7 +30,5 @@ Thumbs.db
 # Record-level data quality reports
 reports/data_quality/epoch/review_records.csv
 reports/data_quality/epoch/numerical_issues.csv
-reports/data_quality/epoch/outlier_details.csv# Record-level data quality reports
-reports/data_quality/epoch/review_records.csv
-reports/data_quality/epoch/numerical_issues.csv
 reports/data_quality/epoch/outlier_details.csv
+reports/data_quality/model_pulse/duplicate_review.csv
